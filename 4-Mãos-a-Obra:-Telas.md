@@ -1,7 +1,3 @@
-
-## Ciclo de vida de uma activity
-* https://dariomungoi.files.wordpress.com/2015/01/basic-lifecycle.png
-
 ## Intent
 Basicamente, é definir uma intenção de iniciar outra atividade(activity), ou seja, trocar de tela.
 Podemos colocar argumentos nessas intenções, como strings, boolean, objetos serializados e etc., para que a próxima activity receba esses argumentos para  poder processá-las. Veremos com mais detalhes no tópico **Serialização**.
